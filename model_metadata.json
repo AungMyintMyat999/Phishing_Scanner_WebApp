@@ -1,0 +1,30 @@
+{
+  "algorithm": "Random Forest Classifier",
+  "dataset_url": "https://raw.githubusercontent.com/shreyagopal/Phishing-Website-Detection-by-Machine-Learning-Techniques/master/DataFiles/5.urldata.csv",
+  "total_samples": 10000,
+  "train_samples": 13985,
+  "test_samples": 6500,
+  "features": [
+    "Have_IP",
+    "Have_At",
+    "URL_Length",
+    "URL_Depth",
+    "Redirection",
+    "Prefix/Suffix",
+    "TinyURL"
+  ],
+  "accuracy": 0.8962,
+  "roc_auc": 0.7997,
+  "raw_dataset_accuracy": 0.8075,
+  "raw_dataset_roc_auc": 0.8708,
+  "feature_importances": {
+    "Have_IP": 0.0354,
+    "Have_At": 0.0701,
+    "URL_Length": 0.0717,
+    "URL_Depth": 0.2691,
+    "Redirection": 0.0171,
+    "Prefix/Suffix": 0.4428,
+    "TinyURL": 0.0938
+  },
+  "trained_at": "2026-12-01T22:40:38.161411+00:00"
+}
