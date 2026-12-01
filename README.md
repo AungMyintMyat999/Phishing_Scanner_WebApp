@@ -2,6 +2,12 @@
 
 A lightweight, real-time phishing URL detection web application built with **Flask**, **scikit-learn**, and a dark/slate cybersecurity dashboard. It analyzes lexical URL structure in milliseconds without ever fetching or visiting the target URL.
 
+## Live Preview
+
+![PhishGuard Dashboard](dashboard.png)
+
+![PhishGuard Dashboard Preview](dashboard1.png)
+
 ## Features
 
 - **Machine Learning Detection**: Trains a `RandomForestClassifier` on the 10,000-row [Phishing Website Detection dataset](https://raw.githubusercontent.com/shreyagopal/Phishing-Website-Detection-by-Machine-Learning-Techniques/master/DataFiles/5.urldata.csv) (`5.urldata.csv`) using 7 lexical URL features:
